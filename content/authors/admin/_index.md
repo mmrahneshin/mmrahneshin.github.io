@@ -19,7 +19,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: "Computer Engineering Graduate"
+role: "M.Sc. Student in Artificial Intelligence"
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -53,6 +53,8 @@ interests:
   - Data Structures & Algorithm Design
 
 education:
+  - area: M.Sc. in Computer Science and Engineering (Artificial Intelligence)
+    institution: Ferdowsi University of Mashhad (FUM)
   - area: BSc Computer Engineering
     institution: Ferdowsi University of Mashhad (FUM)
     date_start: 2019-09-01
@@ -180,7 +182,9 @@ skills:
 
 ## About Me
 
-I am a recent B.Sc. graduate in Computer Engineering from Ferdowsi University of Mashhad, with a strong foundation in AI, machine learning, and data structures. My bachelor's final project was an industry collaboration with [Nian Electronic Company](https://nianelectronic.net/en), where I implemented the approach from the research paper [*"Predictive Maintenance of VRLA Batteries in UPS towards Reliable Data Centers"*](https://www.sciencedirect.com/science/article/pii/S240589632031185X) using Gradient Boosted Decision Trees to predict VRLA battery degradation in advance for the company's BTS systems.
+I am pursuing an M.Sc. in Computer Science and Engineering (Artificial Intelligence) at Ferdowsi University of Mashhad, where I also earned a B.Sc. in Computer Engineering. My bachelor's final project applied the method from [*"Predictive Maintenance of VRLA Batteries in UPS towards Reliable Data Centers"*](https://www.sciencedirect.com/science/article/pii/S240589632031185X), using gradient-boosted decision trees to predict VRLA battery degradation in BTS systems.
+
+I designed and implemented [AnchorList](/project/anchorlist/), an efficient list data structure based on an order-statistic tree. The accompanying [research manuscript](/projects/#research-manuscripts) was submitted to *Software: Practice and Experience*.
 
 I directed national- and university-level programming contests as Dataleague's Exercise Design Team Lead and developed an automatic judging system, "Sepehr," for algorithmic problems. My projects extend across transfer learning for age prediction, EEG-based seizure signal classification, and AI agents for games.
 

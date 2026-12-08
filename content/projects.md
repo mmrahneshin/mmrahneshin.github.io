@@ -9,6 +9,18 @@ design:
 
 # Page sections
 sections:
+  - block: markdown
+    id: research-manuscripts
+    content:
+      title: Research Manuscripts
+      text: |-
+        **AnchorList: An Efficient List Data Structure Using Parity-Seeking Red-Black Trees, Improved with Amortized O(1) Push and Pop**
+
+        **Mohammad Mahdi Rahneshin**, Sayed Kamaledin Ghiasi-Shirazi
+
+        Submitted to *Software: Practice and Experience* (2026).
+
+        [View project](/project/anchorlist/) · [Source code on GitHub](https://github.com/mmrahneshin/AnchorList)
   - block: collection
     content:
       title: Selected Projects

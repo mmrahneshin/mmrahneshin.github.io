@@ -11,9 +11,9 @@ profile: false
 reading_time: false
 ---
 
-This undergraduate project was developed in collaboration with [**Nian Electronic Company**](https://nianelectronic.net/en) to implement predictive maintenance for Valve-Regulated Lead-Acid (VRLA) batteries in BTS systems. The project implements the methodology from the research paper [*"Predictive Maintenance of VRLA Batteries in UPS towards Reliable Data Centers"*](https://www.sciencedirect.com/science/article/pii/S240589632031185X)using a Gradient Boosted Decision Trees (GDBT) model.
+This bachelor's final project implemented predictive maintenance for valve-regulated lead-acid (VRLA) batteries in BTS systems. It applies the methodology from [*"Predictive Maintenance of VRLA Batteries in UPS towards Reliable Data Centers"*](https://www.sciencedirect.com/science/article/pii/S240589632031185X) using gradient-boosted decision trees.
 
-The system predicts VRLA battery degradation in advance for the company's BTS systems, helping prevent unexpected failures and optimize maintenance scheduling. Key features include:
+The system forecasts battery degradation in BTS systems to help prevent unexpected failures and improve maintenance scheduling. Key features include:
 - **Battery Health Monitoring**: Real-time assessment of battery condition using performance metrics
 - **Deterioration Prediction**: Early warning system for battery replacement needs  
 - **Cost Optimization**: Reduced downtime and extended battery lifespan through intelligent maintenance
